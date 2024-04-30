@@ -92,5 +92,6 @@ when this is created, go to your private routing table and add a route to the NA
 
 ![image](https://github.com/antsap01/SYS-360/assets/113813026/535877aa-464b-43f9-bf6b-9818e47b7970)
 
+## Configure EC2-Web and EC2-MySQL as a LAMP Stack
 
 
