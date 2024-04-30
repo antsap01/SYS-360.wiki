@@ -46,9 +46,26 @@ Go to the navigation bar and select and create route tables named FinalPubRouteT
 
 from here go to each of the route tables and attach the corresponding subnets to them. 
 
-To do this select the subent and go to subnet associations and click edit. Select the corresponding subnets
+To do this select the subnet and go to subnet associations and click edit. Select the corresponding subnets
 
 ![image](https://github.com/antsap01/SYS-360/assets/113813026/7e74e925-6338-4912-99c8-534e37b4485e)
+
+After this is done, go to the public route table and edit the route. make the destination 0.0.0.0 and the target the IGW 
+
+![image](https://github.com/antsap01/SYS-360/assets/113813026/12b7bf73-3066-4967-9b0f-b49806c751ee)
+
+**Allocate Elastic IP address**
+
+Go to elastic IP and allocate IP Elastic IP address
+
+![image](https://github.com/antsap01/SYS-360/assets/113813026/ebd83e94-62d6-4af7-b304-4cbc36b57172)
+
+## Creating EC2 instances 
+
+Create three EC2 instances, EC2-jump, EC2-MySql, EC2-Web
+
+The EC2-jump and EC2-Web are placed in the public subnets and EC2-MySql is placed in the private subnet. 
+
 
 
 
