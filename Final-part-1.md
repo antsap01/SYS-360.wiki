@@ -161,7 +161,8 @@ go into /var/www/html and then run this command
 
 _cp wp-config-sample.php wp-config.php_
 
-edit the config file 
+add the database, data user, password, and the address to the MySQl server inside wp-config.php
+
 
 
 
