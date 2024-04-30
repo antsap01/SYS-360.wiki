@@ -24,11 +24,15 @@ in the tags section add this:
 
 ![image](https://github.com/antsap01/SYS-360/assets/113813026/7310cd7f-1560-42a5-8417-9b3f179a47d5)
 
-Hit next and configure the next page to look like this 
-
-
+Hit next and configure Management Events and Insight events: 
 
 Hit next and create trail 
+
+Go to trails in the dashboard and select your trail. it should look like this 
+
+![image](https://github.com/antsap01/SYS-360/assets/113813026/2bb72e09-e3e4-4122-a640-2ab751d14a31)
+
+
 
 
 
