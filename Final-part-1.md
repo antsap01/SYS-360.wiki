@@ -66,6 +66,31 @@ Create three EC2 instances, EC2-jump, EC2-MySql, EC2-Web
 
 The EC2-jump and EC2-Web are placed in the public subnets and EC2-MySql is placed in the private subnet. 
 
+## Create Security Group 
+
+Security Groups:
+
+**Public Subnet**
+
+HTTP allowed from Internet only to EC2-Web
+
+SSH allowed from Internet only to EC2-Jumpbox
+
+**Private Subnet**
+
+SSH only allowed from EC2-Jumpbox to EC2-MySQL
+
+**NAT-Gateway Instance**
+
+Go to VPC and create NAT-Gateway 
+
+fill in the prompts as seen in the screenshot 
+
+![image](https://github.com/antsap01/SYS-360/assets/113813026/d8b12775-9f6e-413f-8b3b-16c03c7fc4d5)
+
+when this is created, go to your private routing table and add a route to the NAT instance to the internet 
+
+![image](https://github.com/antsap01/SYS-360/assets/113813026/535877aa-464b-43f9-bf6b-9818e47b7970)
 
 
 
