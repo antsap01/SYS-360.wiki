@@ -94,4 +94,76 @@ when this is created, go to your private routing table and add a route to the NA
 
 ## Configure EC2-Web and EC2-MySQL as a LAMP Stack
 
+**Install the apache webserver**
+
+First run this command on both instances 
+
+_sudo yum install httpd_
+
+after this start and then enable the apache service. Run these commands 
+
+_sudo systemctl start httpd_
+
+_sudo systemctl enable httpd.service_
+
+*Installing mariadb server**
+
+To do this we need to find what version of mariadb is available to download, to do this run this: 
+
+![image](https://github.com/antsap01/SYS-360/assets/113813026/28072936-37a0-4f10-b36b-7ff1a7a42adc)
+
+Inside the red box is the version we want to install: run _sudo yum install -y mariadb105-server_
+
+Start and enable the service by running: 
+
+_sudo systemctl start mariadb_
+
+_sudo systemctl enable mariadb.service_
+
+**install php**
+
+Run this command
+
+_sudo yum install php php-mysql_
+
+then restart httpd 
+
+sudo systemctl restart httpd.service
+
+## Configure MySQL on EC2-MYSQL
+
+run these commands to configure MySQl database
+
+![image](https://github.com/antsap01/SYS-360/assets/113813026/d8baedf8-ade1-4132-993a-02a749010d80)
+
+
+## Install wordpress and configure it on EC2-web
+
+first run _sudo yum install php-gd_
+
+restart httpd 
+
+next grab the lastest version of wordpress from the web. Do this by running this command 
+
+![image](https://github.com/antsap01/SYS-360/assets/113813026/c4ee6ba7-dcf6-4f98-a7b3-a64cbe9fa622)
+
+extract the files from the zip file using this command: _tar xzvf latest.tar.gz_
+
+run this command to transfer wordpress files to the apache root directory 
+
+_sudo rsync -avP ~/wordpress/ /var/www/html/_ 
+
+next run these two command that make a directory and grant privileges to the apache user and group 
+
+![image](https://github.com/antsap01/SYS-360/assets/113813026/a05e21a0-d6f3-4922-9459-dc728bfffff1)
+
+go into /var/www/html and then run this command 
+
+_cp wp-config-sample.php wp-config.php_
+
+edit the config file 
+
+
+
+
 
