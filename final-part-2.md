@@ -26,7 +26,7 @@ in the tags section add this:
 
 Hit next and configure the next page to look like this 
 
-![image](https://github.com/antsap01/SYS-360/assets/113813026/88196d76-6425-4cf8-aaa5-c6c4ddd43b80)
+
 
 Hit next and create trail 
 
